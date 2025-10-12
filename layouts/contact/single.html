@@ -1,0 +1,22 @@
+{{ define "main" }}
+<section class="contact-section container">
+  <div class="grid-contact">
+    <div class="contact-media">
+      {{ with .Params.image }}
+      <img class="img-cover" src="{{ . | relURL }}" alt="{{ $.Title }}" />
+      {{ end }}
+    </div>
+
+    <div class="contact-card card">
+      <h1 class="mb-4">{{ .Title }}</h1>
+      <div class="prose">{{ .Content }}</div>
+      <div class="mt-6">
+        <a class="btn btn-primary" href="mailto:leanhquoc9210@gmail.com"
+          >Gửi Email</a
+        >
+        <a class="btn btn-ghost" href="tel:0355850077">Gọi ngay</a>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

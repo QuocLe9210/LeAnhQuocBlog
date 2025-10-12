@@ -1,0 +1,6 @@
+baseURL = 'https://example.org/'
+languageCode = 'vi-VN'
+title = 'LeAnhQuoc Blog'
+theme = "paper"
+[params]
+hero_image = "/images/blog.jpg"

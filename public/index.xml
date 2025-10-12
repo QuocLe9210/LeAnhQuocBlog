@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LeAnhQuoc Blog</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on LeAnhQuoc Blog</description>
+    <generator>Hugo</generator>
+    <language>vi-VN</language>
+    <lastBuildDate>Fri, 10 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cấu trúc dữ liệu Java</title>
+      <link>http://localhost:1313/blog/my-5-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-5-blog/</guid>
+      <description>&lt;p&gt;Cấu trúc dữ liệu Java là gì?&lt;/p&gt;&#xA;&lt;p&gt;Cấu trúc dữ liệu là cách tổ chức, lưu trữ và quản lý dữ liệu để có thể truy cập và xử lý hiệu quả, trong khi giải thuật (hay thuật toán) &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>Cú pháp java</title>
+      <link>http://localhost:1313/blog/my-second-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-second-blog/</guid>
+      <description>&lt;p&gt;Cú pháp Java ?&lt;/p&gt;&#xA;&lt;p&gt;Cú pháp của ngôn ngữ lập trình Java là tập các quy tắc để xác định các viết và diễn giải một chương trình Java &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>Cú pháp JavaScript</title>
+      <link>http://localhost:1313/blog/my-7-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-7-blog/</guid>
+      <description>&lt;p&gt;Cú pháp JavaScript là gì?&lt;/p&gt;&#xA;&lt;p&gt;Cú pháp của JavaScript là tập hợp các quy tắc xác định một chương trình JavaScript có cấu trúc chính xác &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>Giới thiệu về java</title>
+      <link>http://localhost:1313/blog/my-first-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-first-blog/</guid>
+      <description>&lt;p&gt;Java  là gì?&lt;/p&gt;&#xA;&lt;p&gt;Java là một ngôn ngữ lập trình phổ biến và mạnh mẽ, được tạo ra vào năm 1995 &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>JavaScript OOP (Lập trình hướng đối tượng)</title>
+      <link>http://localhost:1313/blog/my-9-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-9-blog/</guid>
+      <description>&lt;p&gt;JavaScript OOP (Lập trình hướng đối tượng) là gì?&lt;/p&gt;&#xA;&lt;p&gt;là một phương pháp lập trình sử dụng các đối tượng để nhóm dữ liệu (thuộc tính) và các phương thức (hành động) lại với nhau, &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>JavaScripts</title>
+      <link>http://localhost:1313/blog/my-6-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-6-blog/</guid>
+      <description>&lt;p&gt;JavaScript là gì?&lt;/p&gt;&#xA;&lt;p&gt;JavaScript là ngôn ngữ lập trình của web. Nó có thể tính toán, thao tác và xác thực dữ liệu &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>Le Anh Quoc Blogs    </title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;!-- raw HTML omitted --&gt;&#xA;&lt;p&gt;Chào mừng mọi người đến với &lt;strong&gt;Lê Anh Quốc Blogs  của tôi&lt;/strong&gt;. Trong Blogs này, tôi sẽ chia sẻ những kiến thức và kinh nghiệm của mình về lập trình &lt;strong&gt;Java &amp;amp; JavaScript&lt;/strong&gt; . Đặc biệt, tôi sẽ chia sẽ cho các bạn  dành cho người mới, giúp các bạn có thể hiểu được các khái niệm cơ bản và các kỹ thuật mới nhất của ngôn ngữ này.&#xA;Khóa học &lt;strong&gt;Java và JavaScript&lt;/strong&gt; được thiết kế nhằm giúp người học làm chủ hai ngôn ngữ lập trình phổ biến nhất hiện nay.&#xA;Cả hai đều có vai trò quan trọng trong phát triển phần mềm hiện đại — &lt;strong&gt;Java&lt;/strong&gt; mạnh mẽ cho ứng dụng doanh nghiệp và &lt;strong&gt;JavaScript&lt;/strong&gt; linh hoạt cho web tương tác.&lt;br&gt;&#xA;Tôi hy vọng rằng Blog của tôi sẽ giúp cho các bạn có thể học được lập trình &lt;strong&gt;Java &amp;amp; JavaScript&lt;/strong&gt; một cách dễ dàng và thú vị. Hãy theo dõi các Blogs mới nhất của tôi để cập nhật Blogs mới  nhất!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Liên hệ với chúng tôi    </title>
+      <link>http://localhost:1313/contact/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/contact/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Số Điện thoại&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;0355850077&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Email&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;mailto:leanhquoc9210@gmail.com&#34;&gt;leanhquoc9210@gmail.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Dịa Chỉ&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bien Hoa, Dong Nai&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>OOP Java</title>
+      <link>http://localhost:1313/blog/my-four-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-four-blog/</guid>
+      <description>&lt;p&gt;OOP Java ?&lt;/p&gt;&#xA;&lt;p&gt;(OOP là viết tắt của Lập trình hướng đối tượng) &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>Toán tử Java</title>
+      <link>http://localhost:1313/blog/my-third-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-third-blog/</guid>
+      <description>&lt;p&gt;Toán tử Java ?&lt;/p&gt;&#xA;&lt;p&gt;Toán tử Java là các ký hiệu được sử dụng để thực hiện các phép toán cụ thể trên các toán hạng (biến, giá trị, hằng số) &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+    <item>
+      <title>Toán tử JavaScript</title>
+      <link>http://localhost:1313/blog/my-8-blog/</link>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/my-8-blog/</guid>
+      <description>&lt;p&gt;Toán tử JavaScript là gì?&lt;/p&gt;&#xA;&lt;p&gt;Toán tử JavaScript là các ký hiệu đặc biệt dùng để thực hiện các phép tính, so sánh &amp;hellip;&lt;/p&gt;&#xA;</description>
+    </item>
+  </channel>
+</rss>

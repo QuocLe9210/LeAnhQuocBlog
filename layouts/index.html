@@ -1,0 +1,32 @@
+{{ define "main" }} {{ $hero := .Site.Params.hero_image | default
+"/images/blog.jpg" | relURL }}
+
+<section class="hero" style="background-image: url('{{ $hero }}');">
+  <div class="container">
+    <h1 class="hero-title">Xin Chào đến với Blog khóa học của tôi</h1>
+    <p>
+      Khám phá các khóa học chất lượng cao để nâng cao kỹ năng và kiến thức của
+      bạn.
+    </p>
+  </div>
+</section>
+
+<section class="container mt-6">
+  <h1>Blog xem gần đây</h1>
+  {{ range $i, $p := first 10 (where .Site.RegularPages "Type" "blog") }}
+  <article class="blog-preview card {{ if modBool $i 2 }}reverse{{ end }}">
+    {{ with $p.Params.image }}
+    <img class="img-cover" src="{{ . | relURL }}" alt="{{ $p.Title }}" />
+    {{ end }}
+
+    <div class="content">
+      <h2 class="card-title">
+        <a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+      </h2>
+      <p class="card-desc">{{ $p.Summary }}</p>
+      <a href="{{ $p.RelPermalink }}" class="btn btn-ghost">Read More</a>
+    </div>
+  </article>
+  {{ end }}
+</section>
+{{ end }}

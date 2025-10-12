@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <div class="container">
+    <article class="card">
+      <header class="mb-4">
+        <h1>{{ .Title }}</h1>
+        <p class="muted"><em>{{ .Date.Format "January 2, 2006" }}</em></p>
+      </header>
+      {{ with .Params.image }}
+        <img class="img-cover mb-4" src="{{ . | relURL }}" alt="{{ $.Title }}" />
+      {{ end }}
+      <div class="prose">{{ .Content }}</div>
+      <footer class="mt-6">
+        <a class="btn btn-ghost" href="{{ "/blog/" | relURL }}">← Back to Blog</a>
+      </footer>
+    </article>
+  </div>
+{{ end }}
