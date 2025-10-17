@@ -7,25 +7,22 @@ date: 2025-10-10
 
 <div class="text-normal">
 
-Chào mừng mọi người đến với **Lê Anh Quốc Blogs  của tôi**. Trong Blogs này, tôi sẽ chia sẻ những kiến thức và kinh nghiệm của mình về lập trình **Java & JavaScript** . Đặc biệt, tôi sẽ chia sẽ cho các bạn  dành cho người mới, giúp các bạn có thể hiểu được các khái niệm cơ bản và các kỹ thuật mới nhất của ngôn ngữ này.
-Khóa học **Java và JavaScript** được thiết kế nhằm giúp người học làm chủ hai ngôn ngữ lập trình phổ biến nhất hiện nay. 
-Cả hai đều có vai trò quan trọng trong phát triển phần mềm hiện đại — **Java** mạnh mẽ cho ứng dụng doanh nghiệp và **JavaScript** linh hoạt cho web tương tác.  
-Tôi hy vọng rằng Blog của tôi sẽ giúp cho các bạn có thể học được lập trình **Java & JavaScript** một cách dễ dàng và thú vị. Hãy theo dõi các Blogs mới nhất của tôi để cập nhật Blogs mới  nhất!   
+Chào mừng mọi người đến với **Lê Anh Quốc Blogs  của tôi**. Mình là **Lê Anh Quốc**  – một lập trình viên yêu thích xây dựng ứng dụng web và hệ thống backend. Mình có niềm đam mê với việc tạo ra các sản phẩm có tính thực tiễn cao, dễ bảo trì, và tối ưu trải nghiệm người dùng.  
 </div>
 
-### Các chủ đề nổi bật trong khóa học bao gồm:
-- **Giới thiệu về Java:** Java là một ngôn ngữ lập trình phổ biến và mạnh mẽ, được tạo ra vào năm 1995.
-Nó thuộc sở hữu của Oracle và hơn 3 tỷ thiết bị chạy Java.
-- **Cú pháp java:** Cú pháp của ngôn ngữ lập trình Java là tập các quy tắc để xác định các viết và diễn giải một chương trình Java. 
-- **Toán tử Java:** Toán tử Java là các ký hiệu đặc biệt được sử dụng để thực hiện các phép toán trên một hoặc nhiều toán hạng (biến hoặc giá trị). Chúng bao gồm các phép toán số học, so sánh, logic, gán, và các toán tử khác như tăng/giảm giá trị. 
-- **OOP Java:** Lập trình thủ tục là viết các thủ tục hoặc phương pháp thực hiện trên dữ liệu, trong khi lập trình hướng đối tượng là về tạo các đối tượng chứa cả dữ liệu và phương thức.Lập trình thủ tục là viết các thủ tục hoặc phương pháp thực hiện trên dữ liệu, trong khi lập trình hướng đối tượng là về tạo các đối tượng chứa cả dữ liệu và phương thức.
+### Kỹ năng & thế mạnh kỹ thuật:
+- Mình có kinh nghiệm làm việc với Java & JAVASCRIPTS & C# và .NET để xây dựng hệ thống backend mạnh mẽ, có khả năng mở rộng và bảo mật.
+Bên cạnh đó, mình cũng thành thạo Node.js cho các ứng dụng web linh hoạt, kết hợp với Vite để tối ưu quá trình phát triển front-end.
+Tailwind CSS là công cụ mình yêu thích để thiết kế giao diện vì sự tiện lợi, tốc độ và khả năng tùy biến mạnh mẽ.
 
-- **Cấu trúc dữ liệu Java:** Cấu trúc dữ liệu là cách tổ chức, lưu trữ và quản lý dữ liệu để có thể truy cập và xử lý hiệu quả.  
+### Phong cách làm việc & triết lý lập trình:
+- Mình tin rằng “code đẹp là code dễ đọc, dễ bảo trì và phục vụ người dùng thực tế”.
+Khi làm việc, mình luôn cố gắng viết mã sạch, có cấu trúc rõ ràng, và tận dụng sức mạnh của framework để đạt hiệu quả cao nhất.
+Ngoài ra, mình thích khám phá các cách kết hợp giữa front-end và back-end để tạo ra sản phẩm mượt mà và giàu tính tương tác.
 
-- **JavaScripts:** JavaScript là ngôn ngữ lập trình của web. Nó có thể tính toán, thao tác và xác thực dữ liệu
-- **Cú pháp JavaScript:** Cú pháp của JavaScript là tập hợp các quy tắc xác định một chương trình JavaScript có cấu trúc chính xác
-- **Toán tử JavaScript:** Toán tử JavaScript là các ký hiệu đặc biệt dùng để thực hiện các phép tính, so sánh
-- **JavaScript OOP (Lập trình hướng đối tượng):** là một phương pháp lập trình sử dụng các đối tượng để nhóm dữ liệu (thuộc tính) và các phương thức (hành động) lại với nhau.  
+### Mục tiêu tương lai:
+- Mục tiêu của mình là trở thành một full-stack developer chuyên sâu về C# và JavaScript, có khả năng triển khai các giải pháp web hiện đại từ backend đến frontend.
+Mình cũng muốn chia sẻ kiến thức và trải nghiệm qua blog này – hy vọng nó có thể giúp đỡ những bạn đang học hoặc làm việc trong lĩnh vực tương tự.
 
 
 
